@@ -8,7 +8,7 @@ Welcome to the TheoZon wiki!
 
 * [Schema]()
 
-* [Sample State]()
+* [Sample State](sample-state)
 
 * [Frontend Routes and Components]()
 
