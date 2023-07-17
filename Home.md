@@ -4,7 +4,7 @@ Welcome to the TheoZon wiki!
 
 [TheoZon Live]() 
 
-* [MVP List]()
+* [MVP List](mvp-list)
 
 * [Schema]()
 
