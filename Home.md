@@ -6,7 +6,7 @@ Welcome to the TheoZon wiki!
 
 * [MVP List](mvp-list)
 
-* [Schema]()
+* [Schema](schema-log)
 
 * [Sample State](sample-state)
 
