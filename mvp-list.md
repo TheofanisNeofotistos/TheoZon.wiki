@@ -10,11 +10,28 @@ TheoZon, a Amazon clone, is an online shopping application that allows users to 
 * Users can use a demo login to try the site 
 * Users can't use certain features without logging in(Buying items)
 
-## 3. Items 
+## 3. Items (1 days)
 
 * Logged in users can add items to their cart 
 * Users can view items 
+
+
+## 4. Reviews/Ratings (1 days)
+
+* Logged in users can review items purchased 
+* Logged in users can rate sellers 
+
+## 5. Search (2 days)
+
+* Users can search for items in the store 
+
+## 6. Shopping cart (2 days)
+
 * Logged in users can buy items 
+* Logged in users can remove items from their cart 
+
+
+## 7. Production README (0.5 days)
 
 
 
