@@ -10,6 +10,6 @@ Welcome to the TheoZon wiki!
 
 * [Sample State](sample-state)
 
-* [Frontend Routes and Components]()
+* [Frontend Routes and Components](frontend-routes)
 
 * [Backend Routes](backend-routes)
