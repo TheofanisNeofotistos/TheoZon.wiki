@@ -1,6 +1,8 @@
 # Backend Routes
 
-## 
+## HTML
+
+* `GET /`
 
 
 ## API Endpoints
