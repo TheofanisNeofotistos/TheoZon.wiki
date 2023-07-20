@@ -26,9 +26,9 @@
 
 ### reviews
 
-* GET /api/products/:id/reviews - this allows users to get all the reviews for a specific product
-* POST /api/products/:id/reviews - this allows a users to leave a review on a specific product
-* PATCH /api/reviews/:id - this allows the user to edit their review 
-* DELETE /api/reviews/:id: - this will allow the user to delete a review using the specified id 
+* `GET /api/products/:id/reviews` - this allows users to get all the reviews for a specific product
+* `POST /api/products/:id/reviews` - this allows a users to leave a review on a specific product
+* `PATCH /api/reviews/:id` - this allows the user to edit their review 
+* `DELETE /api/reviews/:id` - this will allow the user to delete a review using the specified id 
 
 
