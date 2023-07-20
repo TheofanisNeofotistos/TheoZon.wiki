@@ -12,7 +12,7 @@
 |  updated_at | datetime  |  not null |
 
 
-## ITEMS
+## PRODUCTS
 
 
 |  Column Name |  Data Type  |  Schema |
