@@ -1,4 +1,4 @@
-## USERS
+## Users
 
 
 |  Column Name |  Data Type  |  Schema |
@@ -12,14 +12,29 @@
 |  updated_at | datetime  |  not null |
 
 
-## PRODUCTS
+## Products
 
 
 |  Column Name |  Data Type  |  Schema |
 |---|---|---|
 |  id | bigint  |  not null, primary key |
 |  item_name |  string | not null , indexed, unique  |
+|  item description |  text | not null |
 |  item price  |  integer |  not null |
+|  created_at |  datetime | not null  |
+|  updated_at | datetime  |  not null |
+
+## Cart
+
+
+|  Column Name |  Data Type  |  Schema |
+|---|---|---|
+|  id | bigint  |  not null, primary key |
+|  user_id |  integer | not null , indexed , unique |
+|  product_id |  integer | not null , indexed |
+|  quantity |  integer |  not null |
+|  created_at |  datetime | not null  |
+|  updated_at | datetime  |  not null |
 
 ## Reviews
 
@@ -27,6 +42,7 @@
 |  Column Name |  Data Type  |  Schema |
 |---|---|---|
 |  id | bigint  |  not null, primary key |
+|  body | text |  not null, indexed  |
 |  user_id |  bigint | not null , indexed, foreign key  |
 |  item_id | integer |  not null, indexed , foreign key |
 |  created_at |  datetime | not null  |
