@@ -44,7 +44,7 @@
 |  id | bigint  |  not null, primary key |
 |  body | text |  not null, indexed  |
 |  user_id |  bigint | not null , indexed, foreign key  |
-|  item_id | integer |  not null, indexed , foreign key |
+|  product_id | integer |  not null, indexed , foreign key |
 |  created_at |  datetime | not null  |
 |  updated_at | datetime  |  not null |
 
